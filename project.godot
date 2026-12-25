@@ -1,0 +1,17 @@
+config_version=5
+
+[application]
+config/name="AFGAMES"
+run/main_scene="res://scenes/boot.tscn"
+config/features=PackedStringArray("4.4", "Mobile")
+
+[display]
+window/size/viewport_width=1034
+window/size/viewport_height=476
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=0
+
+[rendering]
+renderer/rendering_method="mobile"
+textures/vram_compression/import_etc2_astc=true
