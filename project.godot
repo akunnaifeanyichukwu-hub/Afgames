@@ -3,7 +3,7 @@ config_version=5
 [application]
 config/name="AFGAMES"
 run/main_scene="res://scenes/boot.tscn"
-config/features=PackedStringArray("4.4", "Mobile")
+config/features=PackedStringArray("4.4", "GL Compatibility")
 
 [display]
 window/size/viewport_width=1034
@@ -13,5 +13,6 @@ window/stretch/aspect="expand"
 window/handheld/orientation=0
 
 [rendering]
-renderer/rendering_method="mobile"
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
 textures/vram_compression/import_etc2_astc=true
